@@ -1,55 +1,38 @@
-# Hello! 👋
+# Hi, I'm Ibrahim Diab 👋
 
-I am Ibrahim Diab, a passionate **iOS Developer** with a degree from the Faculty of Computer and Information Sciences, Computer Science Department, Mansoura University (July 2021). 
+**Senior iOS Developer** at **iCraftSA**, based in Cairo. I build native iPhone apps in Swift, SwiftUI and UIKit, and I've shipped **20+ apps** to the App Store across ride-hailing, delivery, e-commerce, real estate and education, mostly for the Saudi market.
 
----
-
-## 📚 Professional Summary
-- **Programming Languages:** Swift
-- **Frameworks & Tools:** UIKit, SwiftUI, Combine, Core Data, Firebase, REST APIs, Alamofire
-- **Development Tools:** Xcode, Git, Postman
-- **Design Patterns:** MVC, MVVM, Singleton, Dependency Injection (DI)
-- **Experience:** Proficient in creating reusable components, integrating third-party libraries, and enhancing app performance.
+🌐 **Portfolio:** [ibrahim-diab.github.io](https://ibrahim-diab.github.io/)  
+📄 **CV:** [IbrahimDiab-iOS.pdf](https://ibrahim-diab.github.io/App_Icons/IbrahimDiab-iOS.pdf)
 
 ---
 
-## 💼 My Work
-Here are some of the tools and technologies I frequently work with:
+## What I'm working on
 
-<img src="https://user-images.githubusercontent.com/61358381/198679051-1ac6fe2c-1453-41ef-88d5-3dab092c3e0f.png" width="50" height="50" /> <t/>
- <img src="https://img.icons8.com/color/512/swiftui.png" width="50" height="50" />
- <img src="https://user-images.githubusercontent.com/61358381/198678168-101c45d7-5aee-48b1-9ad3-72c2c60f1d89.png" width="50" height="50" />  <t/>
- <img src="https://user-images.githubusercontent.com/61358381/198678179-fc580d8a-5b9a-490a-ba30-c8323567b218.png" width="50" height="50" />
-  <img src="https://user-images.githubusercontent.com/61358381/198679303-69ffba67-ac4b-4c2d-8ef5-75e3073fc990.png" width="50" height="50" /> 
-   <img src="https://user-images.githubusercontent.com/61358381/198678189-8238fcfe-9a00-4bdb-b1e8-7fa4caa4e3cf.png" width="50" height="50" />
-   <img src="https://www.npmjs.com/npm-avatar/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdmF0YXJVUkwiOiJodHRwczovL3MuZ3JhdmF0YXIuY29tL2F2YXRhci85YjQwMDgyYjhjY2FjZTk5NDM4ZGNjMWNiNTQ3MGZkYz9zaXplPTQ5NiZkZWZhdWx0PXJldHJvIn0.XnssU9mpuy1FunPJp8LQXwM48d-a6MouO3nITzDoCOI" width="50" height="50" />
+- **A modern SwiftUI base project.** It's built in Swift 6 with strict concurrency, `@Observable` and async/await, and uses Clean Architecture (MVVM + Coordinator). The team builds its new apps on it.
+- **Multi-app products.** I ship client, captain and provider apps with live maps, real-time sockets and in-app payments, and I adopt iOS 26 APIs as Apple ships them.
+- **AI-agent workflows.** I connect LLMs to Figma, Firebase and our bug tracker through MCP servers. They use tool calling, context engineering and reusable skills to take features from design to tested, released Swift code.
+
+## Tech stack
+
+| Area | Tools |
+| --- | --- |
+| Languages & UI | Swift, SwiftUI, UIKit, Combine, Observation |
+| Architecture | Clean Architecture, MVVM, MVVM-C, Modular Design, Dependency Injection, SOLID |
+| Concurrency | Swift 6 strict concurrency, async/await, Actors, Sendable, AsyncStream |
+| Networking & real time | REST, URLSession, Alamofire, Socket.IO, Pusher, Firebase |
+| Maps & payments | Google Maps SDK, MapKit, Core Location · Apple Pay, MyFatoorah, Thawani |
+| AI | AI agents, MCP servers, tool calling, LLM APIs, Apple Foundation Models, Core ML |
+| Testing & delivery | XCTest, Swift Testing, XCUITest, SwiftLint, TestFlight, App Store Connect |
+
+## Open source
+
+- [**otp_animated_fields**](https://github.com/Ibrahim-Diab/otp_animated_fields): an animated, customizable OTP input for SwiftUI, distributed through Swift Package Manager.
+
+## Reach me
+
+[LinkedIn](https://www.linkedin.com/in/ibrahim-diab7/) · [Portfolio](https://ibrahim-diab.github.io/) · [Stack Overflow](https://stackoverflow.com/users/20919824/ibrahim-diab) · ibrahimdiab011@gmail.com
 
 ---
 
-
-## 🗒 CV
-Download my CV for more details:
-[IbrahimDiab-iOS.pdf](https://github.com/user-attachments/files/21160324/IbrahimDiab-iOS.pdf)
-
-
----
-
-## 📞 Reach Me
-Feel free to connect with me:
-
- <a href="ibrahimdiab011@gmail.com">
-         <img alt="Linkedin" src="https://user-images.githubusercontent.com/61358381/198680726-c6331b2f-e3c9-4972-9d27-4e58ce4cebaf.png"
-         width=30" height="30">
-      </a> 
-            <a href="https://www.linkedin.com/in/ibrahim-diab7/">
-         <img alt="Linkedin" src="https://user-images.githubusercontent.com/61358381/198680720-6a7cce56-a66d-4383-b8c0-f1d3ee81cf0f.png"
-         width=30" height="30">
-      </a>
-      
----
-
-
-## 🎨 Personal Interests
-- ⚽ Football
-- 🎮 Videogames
-- 📚 Reading
+Outside of code: ⚽ football · 🎮 video games · 📚 reading
