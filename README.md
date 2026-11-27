@@ -1,6 +1,6 @@
 # Hi, I'm Ibrahim Diab 👋
 
-**Senior iOS Developer** at **iCraftSA**, based in Cairo. I build native iPhone apps in Swift, SwiftUI and UIKit, and I've shipped **20+ apps** to the App Store across ride-hailing, delivery, e-commerce, real estate and education, mostly for the Saudi market.
+**Senior iOS Developer** at **iCraftSA**. I build native iPhone apps in Swift, SwiftUI and UIKit, and I've shipped **20+ apps** to the App Store across ride-hailing, delivery, e-commerce, real estate and education, mostly for the Saudi market.
 
 🌐 **Portfolio:** [ibrahim-diab.github.io](https://ibrahim-diab.github.io/)  
 📄 **CV:** [IbrahimDiab-iOS.pdf](https://ibrahim-diab.github.io/App_Icons/IbrahimDiab-iOS.pdf)
