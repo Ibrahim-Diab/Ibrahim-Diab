@@ -35,4 +35,4 @@
 
 ---
 
-Outside of code: ⚽ football · 🎮 video games · 📚 reading
+Outside of code: ⚽ football · 🎮 video games
