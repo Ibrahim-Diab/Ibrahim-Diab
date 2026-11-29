@@ -7,6 +7,12 @@
 
 ---
 
+## Experience
+
+- **Senior iOS Developer**, iCraftSA · Jun 2025 – Present
+- **iOS Developer**, Awamer Alshabaka (AAIT) · May 2023 – May 2025
+- **iOS Developer**, MolTaqa · Nov 2022 – May 2023
+
 ## What I'm working on
 
 - **A modern SwiftUI base project.** It's built in Swift 6 with strict concurrency, `@Observable` and async/await, and uses Clean Architecture (MVVM + Coordinator). The team builds its new apps on it.
